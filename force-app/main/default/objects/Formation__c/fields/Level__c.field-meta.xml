@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Level__c</fullName>
+    <label>Level</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Debutant</fullName>
+                <default>false</default>
+                <label>Debutant</label>
+            </value>
+            <value>
+                <fullName>Intermediaire</fullName>
+                <default>false</default>
+                <label>Intermediaire</label>
+            </value>
+            <value>
+                <fullName>Avance</fullName>
+                <default>false</default>
+                <label>Avance</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

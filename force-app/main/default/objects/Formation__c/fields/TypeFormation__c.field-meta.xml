@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TypeFormation__c</fullName>
+    <label>TypeFormation</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Developpement</fullName>
+                <default>false</default>
+                <label>Developpement</label>
+            </value>
+            <value>
+                <fullName>Gestion de projet</fullName>
+                <default>false</default>
+                <label>Gestion de projet</label>
+            </value>
+            <value>
+                <fullName>Configuration</fullName>
+                <default>false</default>
+                <label>Configuration</label>
+            </value>
+            <value>
+                <fullName>Business Analyst</fullName>
+                <default>false</default>
+                <label>Business Analyst</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

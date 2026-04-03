@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Expertise__c</fullName>
+    <label>Expertise</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Salesforce Admin</fullName>
+                <default>false</default>
+                <label>Salesforce Admin</label>
+            </value>
+            <value>
+                <fullName>Salesforce Developer</fullName>
+                <default>false</default>
+                <label>Salesforce Developer</label>
+            </value>
+            <value>
+                <fullName>CRM Consultant</fullName>
+                <default>false</default>
+                <label>CRM Consultant</label>
+            </value>
+            <value>
+                <fullName>Expert Informatique</fullName>
+                <default>false</default>
+                <label>Expert Informatique</label>
+            </value>
+            <value>
+                <fullName>Professeur</fullName>
+                <default>false</default>
+                <label>Professeur</label>
+            </value>
+            <value>
+                <fullName>Chef de projet</fullName>
+                <default>false</default>
+                <label>Chef de projet</label>
+            </value>
+            <value>
+                <fullName>Consultant</fullName>
+                <default>false</default>
+                <label>Consultant</label>
+            </value>
+            <value>
+                <fullName>Developpeur</fullName>
+                <default>false</default>
+                <label>Developpeur</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
